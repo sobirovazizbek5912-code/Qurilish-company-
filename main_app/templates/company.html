@@ -1,0 +1,30 @@
+<h1>{{ company.name }} binolari</h1>
+
+{% for building in buildings %}
+    <p>
+        <a href="{% url 'detail' building.id %}">
+            {{ building.name }}
+        </a>
+    </p>
+{% endfor %}
+
+<div class="container mt-4">
+
+    <h1>{{ company.name }} kompaniyasi</h1>
+
+    <div class="row">
+        {% for b in buildings %}
+        <div class="col-md-4">
+            <div class="card p-3 mb-3">
+                <h5>{{ b.name }}</h5>
+                <p>Narxi: {{ b.price }}</p>
+
+                <a href="/building/{{ b.id }}/" class="btn btn-primary">
+                    Batafsil
+                </a>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+</div>

@@ -1,0 +1,22 @@
+<h1>{{ building.name }}</h1>
+
+<p>Manzil: {{ building.address }}</p>
+<p>Qavatlar: {{ building.floors }}</p>
+<p>Narx: {{ building.price }}</p>
+
+<img src="{{ building.image.url }}">
+
+<div class="container mt-4">
+
+    <div class="card p-4">
+        <h1>{{ building.name }}</h1>
+
+        <p><b>Narxi:</b> {{ building.price }}</p>
+        <p><b>Manzil:</b> {{ building.address }}</p>
+        <p><b>Tavsif:</b> {{ building.description }}</p>
+
+        <p><b>Kompaniya:</b> {{ building.company.name }}</p>
+
+    </div>
+
+</div>
